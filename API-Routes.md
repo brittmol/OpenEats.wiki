@@ -1,8 +1,10 @@
 ## /user
-As a user without an account, I can create or delete my account
+As a user without an account, I can create, edit, or delete my account
 ```
-   GET: /api/users
    GET: /api/users/:userId
+   GET: /api/users/:userId/reservations
+   GET: /api/users/:userId/reviews
+   GET: /api/users/:userId/savedRestaurants
   POST: /api/users
    PUT: /api/users/:userId
 DELETE: /api/users/:userId
@@ -35,9 +37,8 @@ As a logged in user, I can book a reservation at a restaurant, edit that reserva
 ```
 
 ## /review
-As a logged in user, I can create, edit or delete a review on a spot.
+As a logged in user, I can create, edit or delete a review of a restaurant.
 ```
-     GET: /api/user/review
      GET: /api/restaurants/:restaurantId/reviews
     POST: /api/restaurants/:restaurantId/reviews
      PUT: /api/restaurants/:restaurantId/reviews/:reviewId
