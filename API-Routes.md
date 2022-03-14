@@ -16,30 +16,30 @@ DELETE: /api/session
 ```
 
 ## /restaurants
-As a logged in user, I can host a spot, edit the spot, or delete the spot.
+As a logged in user, I can host a restaurant, edit the restaurant, or delete the restaurant.
 ```
-     GET: /api/spots/
-     GET: /api/spots/:spotId
-    POST: /api/spots/
-     PUT: /api/spots/:spotId
-  DELETE: /api/spots/:spotId
+     GET: /api/restaurants/
+     GET: /api/restaurants/:restaurantId
+    POST: /api/restaurants/
+     PUT: /api/restaurants/:restaurantId
+  DELETE: /api/restaurants/:restaurantId
 ```
 
-## /booking
-As a logged in user, I can book a spot, edit that booking, or delete a booking.
+## /reservations
+As a logged in user, I can book a reservation at a restaurant, edit that reservation, or delete a reservation.
 ```
-     GET: /api/bookings
-    POST: /api/bookings
-     PUT: /api/bookings/:bookingId
-  DELETE: /api/bookings/:bookingId
+     GET: /api/restaurants/:restaurantId/reservations
+    POST: /api/restaurants/:restaurantId/reservations
+     PUT: /api/restaurants/:restaurantId/reservations/:reservationId
+  DELETE: /api/restaurants/:restaurantId/reservations/:reservationId
 ```
 
 ## /review
 As a logged in user, I can create, edit or delete a review on a spot.
 ```
      GET: /api/user/review
-     GET: /api/spot/:spotId/reviews
-    POST: /api/spot/:spotId/reviews
-     PUT: /api/user/:userId/reviews/:reviewId
-  DELETE: /api/user/:userId/reviews/:reviewId
+     GET: /api/restaurants/:restaurantId/reviews
+    POST: /api/restaurants/:restaurantId/reviews
+     PUT: /api/restaurants/:restaurantId/reviews/:reviewId
+  DELETE: /api/restaurants/:restaurantId/reviews/:reviewId
 ```
